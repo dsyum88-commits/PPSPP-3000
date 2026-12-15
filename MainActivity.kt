@@ -133,7 +133,11 @@ fun XmbHome() {
                     ) {
                         Text(
                             text = icons[index],
-                            fontSize = if (selectedCategory == category) 35.sp else 27.sp,
+                            fontSize = if (selectedCategory == category) {
+                                35.sp
+                            } else {
+                                27.sp
+                            },
                             color = Color.White
                         )
 
@@ -183,7 +187,7 @@ fun XmbHome() {
                                 )
                             },
                         colors = CardDefaults.cardColors(
-                            containerColor = Color(0x553FFFFFF)
+                            containerColor = Color(0x55FFFFFF)
                         ),
                         shape = RoundedCornerShape(14.dp)
                     ) {
@@ -274,7 +278,7 @@ fun XmbItem(
             .fillMaxWidth()
             .padding(vertical = 5.dp),
         colors = CardDefaults.cardColors(
-            containerColor = Color(0x443FFFFFF)
+            containerColor = Color(0x44FFFFFF)
         ),
         shape = RoundedCornerShape(12.dp)
     ) {
