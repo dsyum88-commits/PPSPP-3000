@@ -354,4 +354,4 @@ fun launchGame(
     } catch (e: Exception) {
         // No compatible emulator was found.
     }
-} 
+}
